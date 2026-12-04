@@ -4,7 +4,7 @@
 
 When a standard your organisation relies on is revised, someone has to work out *what actually changes for us, how much work it is, and what must happen before the transition window closes*. `transition-planner` makes that analysis explicit, repeatable and reviewable.
 
-It is part of the open tooling published by [Continuum Meridian Ventures](https://continuummeridian.com) through its Standards Transition Intelligence (STI) practice, and pairs naturally with [`standards-graph`](https://github.com/continuum-meridian/standards-graph).
+It is part of the open tooling published by [Continuum Meridian Ventures](https://continuummeridian.com) through its Standards Transition Intelligence (STI) practice, and pairs naturally with [`standards-graph`](https://github.com/continuummeridian/standards-graph).
 
 ## What it does
 
