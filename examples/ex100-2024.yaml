@@ -1,0 +1,63 @@
+# Synthetic transition case. Requirement references and summaries are
+# invented for demonstration and do not describe any real standard.
+name: Northfield Water – EX-100 transition
+from: EX-100:2018
+to: EX-100:2024
+deadline: 2026-06-15
+
+deltas:
+  - ref: "4.1"
+    category: modified
+    impact: high
+    summary: Tighter material qualification evidence for liner resins
+    tags: [materials, supply-chain]
+  - ref: "4.2"
+    category: modified
+    impact: medium
+    summary: Installation records must include cure temperature logs
+    tags: [installation, records]
+  - ref: "5.3"
+    category: added
+    impact: critical
+    summary: New post-installation CCTV acceptance criteria
+    tags: [testing, acceptance]
+  - ref: "6"
+    category: clarified
+    impact: low
+    summary: Marking requirements reworded, intent unchanged
+  - ref: "Annex C"
+    category: removed
+    impact: low
+    summary: Legacy test method withdrawn
+
+items:
+  - id: FW-LINING-FRAMEWORK
+    kind: contract
+    name: Lining framework agreement
+    criticality: 0.9
+    owner: Commercial
+    requirements: ["4.1", "4.2", "5.3", "Annex C"]
+  - id: SUP-RESIN-A
+    kind: supplier
+    name: Resin supplier A
+    criticality: 0.7
+    owner: Procurement
+    requirements: ["4.1"]
+  - id: PROC-INSTALL-07
+    kind: procedure
+    name: Installation procedure P-07
+    criticality: 0.6
+    owner: Operations
+    requirements: ["4.2", "6"]
+  - id: SYS-AMS
+    kind: system
+    name: Asset management system
+    criticality: 0.5
+    owner: Digital
+    requirements: ["4.2", "5.3"]
+  - id: TRN-INSTALLERS
+    kind: training
+    name: Installer competence training
+    criticality: 0.4
+    owner: People
+    requirements: ["4.2", "5.3"]
