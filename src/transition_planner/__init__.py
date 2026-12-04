@@ -1,6 +1,6 @@
 """transition-planner: prioritised migration plans for standards transitions.
 
-Maintained by Continuum Meridian Ventures Ltd (Standards Transition Intelligence).
+Maintained by Continuum Meridian Ventures Limited (Standards Transition Intelligence).
 """
 
 from .effort import EffortModel
