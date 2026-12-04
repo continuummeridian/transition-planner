@@ -9,7 +9,7 @@ description = "Turn a change in a technical standard into a prioritised, schedul
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "Apache-2.0" }
-authors = [{ name = "Continuum Meridian Ventures Limited", email = "github@continuummeridian.com" }]
+authors = [{ name = "Continuum Meridian Ventures Ltd", email = "github@continuummeridian.com" }]
 dependencies = ["PyYAML>=6.0"]
 
 [project.optional-dependencies]
